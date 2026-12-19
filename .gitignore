@@ -1,0 +1,25 @@
+# Sensitive local settings
+apikey*
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+*.local
+# Runtime data & caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.runtime/
+*.sqlite*
+*.log
+# Front-end & browser outputs
+node_modules/
+dist/
+playwright-report/
+test-results/
+coverage/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
